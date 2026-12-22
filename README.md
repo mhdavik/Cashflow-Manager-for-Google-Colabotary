@@ -2,7 +2,7 @@
 
 A lightweight Python-based Command Line Interface (CLI) application designed specifically to run within **Google Colab**. This tool allows you to manage your personal finances—tracking income, expenses, and balance—while ensuring your data is safely stored in your **Google Drive**.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/Project-Daspro/blob/main/cashflow-manager.py)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mhdavik/Project-Daspro/blob/main/cashflow-manager.py)
 
 ## ✨ Features
 
